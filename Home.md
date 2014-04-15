@@ -1,1 +1,1 @@
-Welcome to the oadueslookup wiki!
+This plugin is still a work in progress and does not actually work yet!  Check back soon.
