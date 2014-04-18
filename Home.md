@@ -4,20 +4,6 @@ Welcome!
 
 OA Dues Lookup is a Wordpress plugin to allow your Order of the Arrow lodge members look up whether their dues are paid or not.  It currently works in conjunction with data exported from [OA LodgeMaster](http://lodgemaster.oa-bsa.org/), however, if you have some other system that can export data to an Excel spreadsheet, file an issue requesting it and I'll try to make it work.
 
-# Screenshots
-
-The main page looks like this:
-
-![Intro Screen](http://www.justdave.net/oadueslookup/intro-screen.png)
-
-From there you can look up a member ID and hopefully get a result like this:
-
-![Paid Results Screen](http://www.justdave.net/oadueslookup/good-results.png)
-
-Or maybe one like this:
-
-![Unpaid Results Screen](http://www.justdave.net/oadueslookup/unpaid-results.png)
-
 # Download and Installation
 
 You can download the plugin from [https://github.com/justdave/oadueslookup/releases](https://github.com/justdave/oadueslookup/releases)
@@ -40,4 +26,18 @@ As you probably noticed because this is hosted on Github, the plugin is open sou
 
 # How to get help or report problems
 
-Use the [issue tracker](https://github.com/justdave/oadueslookup/issues). Or email me at the address in the screenshots above.
+Use the [issue tracker](https://github.com/justdave/oadueslookup/issues). Or email me at the address in the screenshots below.
+
+# Screenshots
+
+The main page looks like this:
+
+![Intro Screen](http://www.justdave.net/oadueslookup/intro-screen.png)
+
+From there you can look up a member ID and hopefully get a result like this:
+
+![Paid Results Screen](http://www.justdave.net/oadueslookup/good-results.png)
+
+Or maybe one like this:
+
+![Unpaid Results Screen](http://www.justdave.net/oadueslookup/unpaid-results.png)
