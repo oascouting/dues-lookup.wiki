@@ -1,6 +1,10 @@
+# About OA Dues Lookup
+
 Welcome!
 
 OA Dues Lookup is a Wordpress plugin to allow your Order of the Arrow lodge members look up whether their dues are paid or not.  It currently works in conjunction with data exported from [OA LodgeMaster](http://lodgemaster.oa-bsa.org/), however, if you have some other system that can export data to an Excel spreadsheet, file an issue requesting it and I'll try to make it work.
+
+# Screenshots
 
 The main page looks like this:
 
@@ -8,13 +12,21 @@ The main page looks like this:
 
 From there you can look up a member ID and hopefully get a result like this:
 
-![Results Screen](http://www.justdave.net/oadueslookup/good-results.png)
+![Paid Results Screen](http://www.justdave.net/oadueslookup/good-results.png)
+
+Or maybe one like this:
+
+![Unpaid Results Screen](http://www.justdave.net/oadueslookup/unpaid-results.png)
+
+# Download and Installation
 
 You can download the plugin from [https://github.com/justdave/oadueslookup/releases](https://github.com/justdave/oadueslookup/releases)
 
 To install it: in the Wordpress admin, go to Plugins > Add New > Upload, and give it the zip file.  Click "Activate Plugin" after it finishes installing.  Then go to Settings > OA Dues Lookup to find the settings for it.  This is also where you upload the file exported from OALM.
 
 It defaults to using /oadueslookup as the URL.  Feel free to make it something simple like /dues or whatever else suits you.
+
+# Design Goals
 
 My design goals in creating this (mostly to deal with privacy concerns) were:
 
@@ -25,3 +37,7 @@ My design goals in creating this (mostly to deal with privacy concerns) were:
 not in the list, it will suggest how to submit their ID to us.
 
 As you probably noticed because this is hosted on Github, the plugin is open source.  If programming is your thing and you want to help maintain this, feel free to fork it and send me pull requests (or put a patch in a ticket).  I'm also open to trying to make this work for people, so if you want it to do something it doesn't, feel free to file tickets in the [issue tracker](https://github.com/justdave/oadueslookup/issues).
+
+# How to get help or report problems
+
+Use the [issue tracker](https://github.com/justdave/oadueslookup/issues). Or email me at the address in the screenshots above.
