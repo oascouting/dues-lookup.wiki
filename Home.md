@@ -1,1 +1,1 @@
-This plugin is still a work in progress and does not actually work yet!  Check back soon.
+It works now!  But the docs are lacking still.  They'll be here soon.
