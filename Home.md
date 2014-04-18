@@ -16,8 +16,6 @@ To install it: in the Wordpress admin, go to Plugins > Add New > Upload, and giv
 
 It defaults to using /oadueslookup as the URL.  Feel free to make it something simple like /dues or whatever else suits you.
 
-As you probably noticed because this is hosted on Github, the plugin is open source.  If programming is your thing and you want to help maintain this, feel free to fork it and send me pull requests (or put a patch in a ticket).  I'm also open to trying to make this work for people, so if you want it to do something it doesn't, feel free to file tickets in the [issue tracker](https://github.com/justdave/oadueslookup/issues).
-
 My design goals in creating this (mostly to deal with privacy concerns) were:
 
 1. To look up whether your dues are paid or not, you need to know your member ID.  This is a piece of information that's generally not out there and won't really be of use to an identity thief anyway.
@@ -25,3 +23,5 @@ My design goals in creating this (mostly to deal with privacy concerns) were:
 1. The result the member gets to look at doesn't include any names.  It only has the date they last paid dues, and what year they're paid up through.
 1. If we don't have their BSA Member ID on file, they can't look up their dues.  We're not allowed to renew their membership without it now anyway (at least in my council), so if we don't have it on file, they're not technically a member, even if they paid up. If someone tries to look up an ID that's
 not in the list, it will suggest how to submit their ID to us.
+
+As you probably noticed because this is hosted on Github, the plugin is open source.  If programming is your thing and you want to help maintain this, feel free to fork it and send me pull requests (or put a patch in a ticket).  I'm also open to trying to make this work for people, so if you want it to do something it doesn't, feel free to file tickets in the [issue tracker](https://github.com/justdave/oadueslookup/issues).
