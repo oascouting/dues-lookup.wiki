@@ -4,6 +4,9 @@ Welcome!
 
 OA Dues Lookup is a Wordpress plugin to allow your Order of the Arrow lodge members look up whether their dues are paid or not.  It currently works in conjunction with data exported from [OA LodgeMaster](http://lodgemaster.oa-bsa.org/), however, if you have some other system that can export data to an Excel spreadsheet, file an issue requesting it and I'll try to make it work.
 
+* [Download and Installation](#download-and-installation)
+* [Design Goals](#design-goals)
+
 # Download and Installation
 
 You can download the plugin from [https://github.com/justdave/oadueslookup/releases](https://github.com/justdave/oadueslookup/releases)
