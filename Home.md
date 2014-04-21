@@ -18,9 +18,7 @@ To install it: in the Wordpress admin, go to Plugins > Add New > Upload, and giv
 
 It defaults to using /oadueslookup as the URL.  Feel free to make it something simple like /dues or whatever else suits you.
 
-There currently is no update mechanism (it won't show up in the updates panel when there's a new version) because wordpress.org makes you host it in their subversion repo if you want to make use of that, and I'd rather use github.  So you'll need to check back here from time to time to see if there's a new version.  There are ways to make the update mechanism work without depending on wordpress.org, but they're complicated. I'm thinking about it. :-)
-
-Because of not being tied into the update system, if you already have it installed, you need to deactivate **and delete** the existing version before installing the new one.  It will keep your config, don't worry.
+Versions prior to 1.0.3 did not check for updates.  If you have version 1.0.2 or older installed, you will need to deactivate **and delete** the existing version before installing version 1.0.3 or newer.  It will keep your config, don't worry.  As of version 1.0.3, future versions should show up in Wordpress's Plugin Updates panel when they are available.
 
 # Design Goals
 
