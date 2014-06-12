@@ -49,3 +49,16 @@ From there you can look up a member ID and hopefully get a result like this:
 Or maybe one like this:
 
 ![Unpaid Results Screen](http://www.justdave.net/oadueslookup/unpaid-results.png)
+
+There are pre-installed "fake ID numbers" that can be used as test codes to test the various situations.  You can use [Nataepu Shohpe's installation](http://nslodge.org/dues) to try them out to see what the responses look like.  Someday (hopefully soon) the output will be more customizable.
+
+| test code | ID on file | dues paid | BSA audit result |
+|:------:|:---:|:---:|:--------------:|
+| 123452 | No  | n/a | n/a            |
+| 123453 | Yes | No  | No Match Found |
+| 123454 | Yes | Yes | Not Registered |
+| 123455 | Yes | Yes | Registered     |
+| 123456 | Yes | No  | Registered     |
+| 123457 | Yes | Yes | No Match Found |
+| 123458 | Yes | No  | Not Registered |
+| 123459 | Yes | Yes | never run      |
