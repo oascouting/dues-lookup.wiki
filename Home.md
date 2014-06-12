@@ -8,11 +8,11 @@ OA Dues Lookup is a Wordpress plugin to allow your Order of the Arrow lodge memb
 * [Design Goals](#design-goals)
 * [How to get help or report problems](#how-to-get-help-or-report-problems)
 * [Screenshots](#screenshots)
-* [OALM Setup/Export/Import Instructions](https://github.com/justdave/oadueslookup/wiki/OALM-Export)
+* [OALM Setup/Export/Import Instructions](https://github.com/oa-bsa/dues-lookup/wiki/OALM-Export)
 
 # Download and Installation
 
-You can download the plugin from [https://github.com/justdave/oadueslookup/releases/latest](https://github.com/justdave/oadueslookup/releases/latest)
+You can download the plugin from [https://github.com/oa-bsa/dues-lookup/releases/latest](https://github.com/oa-bsa/dues-lookup/releases/latest)
 
 To install it: in the Wordpress admin, go to Plugins > Add New > Upload, and give it the zip file.  Click "Activate Plugin" after it finishes installing.  Then go to Settings > OA Dues Lookup to find the settings for it.  This is also where you upload the file exported from OALM.
 
@@ -34,7 +34,7 @@ As you probably noticed because this is hosted on Github, the plugin is open sou
 
 # How to get help or report problems
 
-Use the [issue tracker](https://github.com/justdave/oadueslookup/issues). Or email me at the address in the screenshots below.
+Use the [issue tracker](https://github.com/oa-bsa/dues-lookup/issues). Or email me at the address in the screenshots below.
 
 # Screenshots
 
