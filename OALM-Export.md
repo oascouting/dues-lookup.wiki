@@ -22,7 +22,8 @@
 ## Creating the export file
 1. Go to the Member Manager
 1. In the Filters box in the left column, change the Views dropdown to the view name you chose above (example: "Website Self-serve Export")
-1. After it loads, click on "Export Members" in the toolbar at the top.
+1. After it loads, click on "Export" in the toolbar at the top.
+1. Choose "Excel Workbook (*.xlsx)" for the Export Format. The setting for "separate tabs for each group" can be ignored since the view doesn't have any groups defined. Click "OK".
 1. Name it whatever you want and save it.
 1. Wait for the export to complete (The spinner should show up after a moment and then go away when it's done)
 
