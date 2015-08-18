@@ -62,3 +62,5 @@ There are pre-installed "fake ID numbers" that can be used as test codes to test
 | 123457 | Yes | Yes | No Match Found |
 | 123458 | Yes | No  | Not Registered |
 | 123459 | Yes | Yes | never run      |
+
+[OALM Setup/Export/Import Instructions](https://github.com/oa-bsa/dues-lookup/wiki/OALM-Export)
