@@ -20,7 +20,7 @@ It defaults to using /oadueslookup as the URL.  Feel free to make it something s
 
 Versions prior to 1.0.3 did not check for updates.  If you have version 1.0.2 or older installed, you will need to deactivate **and delete** the existing version before installing version 1.0.3 or newer.  It will keep your config, don't worry.  As of version 1.0.3, future versions should show up in Wordpress's Plugin Updates panel when they are available.
 
-If you get a "Page Not Found" error from WordPress after uploading your import file from LodgeMaster, it usually means your import is taking longer to process than the '''max_execution_time''' setting in your PHP installation.  Try raising that value until it works (you may need to kill existing php processes for the settings change to take effect).
+If you get a "Page Not Found" error from WordPress after uploading your import file from LodgeMaster, it usually means your import is taking longer to process than the `max_execution_time` setting in your PHP installation.  Try raising that value until it works (you may need to kill existing php processes for the settings change to take effect).
 
 # Design Goals
 
