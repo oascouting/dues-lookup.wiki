@@ -1,3 +1,5 @@
+NOTE: (2019/01/01) LodgeMaster 4.2 changed the way BSA Membership Verification works in a way that breaks the logic used in this plugin.  There will be an update to the plugin soon to address this.  This very likely doesn't work at all currently.
+
 ## Initial Setup
 
 1. Open the Member Manager
