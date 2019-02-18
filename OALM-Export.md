@@ -1,32 +1,26 @@
-NOTE: (2019/01/01) LodgeMaster 4.2 changed the way BSA Membership Verification works in a way that breaks the logic used in this plugin.  There will be an update to the plugin soon to address this.  This very likely doesn't work at all currently.
-
 ## Initial Setup
 
 1. Open the Member Manager
-1. Click on the dropdown for "Dues Years To Include"
-1. Scroll to the top and checkmark "Select All"
-1. Click OK
-1. Click "Get Members"
-1. After it loads, click the "Column Chooser" button at the bottom left.
+1. In the toolbar, select "Advanced Filtering"
+1. Under "Include Years", choose "Select All"
+1. Click the "OK" button
+1. In the Custom Filter Editor, click the green "+" icon, and select "Add Condition"
+1. Click the blue "Award Date" item and change it to "BSA ID"
+1. Click the green "Equals" and change it to "Is not blank"
+1. Click the "Apply" button at the bottom
+1. After the view refreshes, from the toolbar, select "Show/Hide Column Chooser"
 1. Drag columns from the header into the Column Chooser box to remove them, and from the Column Chooser box into the header to add them.  You want the following columns to be the only ones in your grid:
-   `BSA ID`, `Max Dues Year`, `Dues Paid Date`, `Level`, `Reg. Audit Date`, `Reg. Audit Result`
-1. Click the pencil icon at the bottom right
-1. Click the green + icon
-1. Click on the green "Bad Email" and change it to "BSA ID"
-1. Click on the blue "equals" next to "BSA ID" and change it to "is not null"
-1. Click "OK" at the bottom.
-1. Click on "Save View" in the toolbar at the top
-1. Give it a name you can remember (I called mine "Website Self-serve Export")
-1. Change the "Include Dues Query" option to "Relative to current dues year"
-1. Check-mark "Public Edit" if you want other users to be able to change it in the future.
-1. Click the "Save" button.
+   `BSA ID`, `Max Dues Year`, `Dues Paid Date`, `Level`, `BSA Active Registration`, `BSA Active Registration Overridden`, `BSA Last Verification Date`, `BSA Last Verification Status`
+1. On the left navigation, under Custom Views, click the green [+] icon
+1. In the next dialog, enter the "View Name": Website Self-serve Export (or other name if you prefer)
+1. Change the value of "Dues Years to Include" to "Relative To Current Dues Year"
+1. Click the "Save" button
 
 ## Creating the export file
 1. Go to the Member Manager
-1. In the Filters box in the left column, change the Views dropdown to the view name you chose above (example: "Website Self-serve Export")
+1. On the left navigation, under Custom Views, choose the view name you chose above (example: "Website Self-serve Export")
 1. After it loads, click on "Export" in the toolbar at the top.
-1. Choose "Excel Workbook (*.xlsx)" for the Export Format. The setting for "separate tabs for each group" can be ignored since the view doesn't have any groups defined. Click "OK".
-1. Name it whatever you want and save it.
+1. Choose "Excel Workbook (*.xlsx)" for the Export Format. The setting for "Separate Tabs Per Group" can be ignored since the view doesn't have any groups defined. The setting for "Export All Columns" leave as "No". Click the "Create File" button.
 1. Wait for the export to complete (The spinner should show up after a moment and then go away when it's done)
 
 ## Importing into the OA Dues Lookup plugin
