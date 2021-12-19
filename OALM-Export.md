@@ -25,9 +25,7 @@
 
 ## Importing into the OA Dues Lookup plugin
 1. Log into your Wordpress site
-1. Go to Settings > OA Dues Lookup
-1. In the "Import Data" section, click the "Browse" button
-1. Choose the file you exported above
-1. Click the "Upload" button
+1. Go to OA Tools > Import Dues
+1. Drag the file you created above into the box, or click on the box and then go pick it.
 
 You'll want to repeat the export/import process on a regular schedule, probably not too long after you've entered new dues payment or run a ScoutNet audit.
