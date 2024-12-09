@@ -10,7 +10,7 @@
 1. Click the "Apply" button at the bottom
 1. After the view refreshes, from the toolbar, select "Show/Hide Column Chooser"
 1. Drag columns from the header into the Column Chooser box to remove them, and from the Column Chooser box into the header to add them.  You want the following columns to be the only ones in your grid:
-   `BSA ID`, `Max Dues Year`, `Dues Paid Date`, `Level`, `BSA Active Registration`, `BSA Active Registration Overridden`, `BSA Last Verification Date`, `BSA Last Verification Status`
+   `Member ID`, `Max Dues Year`, `Dues Paid Date`, `Level`, `Scouting Active Registration`, `Scouting Active Registration Overridden`, `Scouting Last Verification Date`, `Scouting Last Verification Status`
 1. On the left navigation, under Custom Views, click the green [+] icon
 1. In the next dialog, enter the "View Name": Website Self-serve Export (or other name if you prefer)
 1. Change the value of "Dues Years to Include" to "Relative To Current Dues Year"
